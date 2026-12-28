@@ -9,7 +9,6 @@ vim.keymap.set("n", "<leader>cd", "<cmd>Ex<CR>", { desc = "Explorer" })
 vim.keymap.set("n", "<leader>u", "<cmd>Undotree<CR>", { desc = "Nvim Undotree" })
 vim.keymap.set("n", "<leader>bd", "<cmd>bdel<CR>", { desc = "Delete buffer" })
 
-
 local fzf = require("fzf-lua")
 
 fzf.setup({
@@ -26,3 +25,14 @@ set("n", "<leader>fg", fzf.live_grep, { desc = "Live grep in project" })
 set("n", "<leader>fb", fzf.buffers, { desc = "Find open buffers" })
 set("n", "<leader>fh", fzf.helptags, { desc = "Search help tags" })
 set("n", "<leader>fr", fzf.oldfiles, { desc = "Open recent files" })
+
+local function find_nvim_config()
+  require("fzf-lua").files({
+    cwd = vim.fn.stdpath("config"),
+    prompt = "Nvim Config> ",
+  })
+end
+
+set("n", "<leader>fc", find_nvim_config, { desc = "Find Neovim config files" })
+
+

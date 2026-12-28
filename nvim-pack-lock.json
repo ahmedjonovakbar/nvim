@@ -20,10 +20,6 @@
       "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
-    "oil.nvim": {
-      "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
-      "src": "https://github.com/stevearc/oil.nvim"
-    },
     "tokyonight.nvim": {
       "rev": "590951094a8f0b422b17c45788500fd719de86aa",
       "src": "https://github.com/folke/tokyonight.nvim"
